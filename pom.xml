@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<groupId>com.example.quantum</groupId>
+	<artifactId>Quantum</artifactId>
+	<version>1.0.0</version>
+
+	<packaging>jar</packaging>
+
+	<name>Quantum</name>
+	<url>https://github.com/rahamath18/Quantum</url>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <source>21</source>
+                    <target>21</target>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+    <description>Quantum</description>
+
+	<organization>
+		<name>Personal</name>
+		<url>https://www.linkedin.com/in/rahamathullah-s-18a12816/</url>
+	</organization>
+
+	<developers>
+		<developer>
+			<id>rahamath18</id>
+			<name>Rahamath S</name>
+			<email>rahamath18@yahoo.com</email>
+			<organization>Personal</organization>
+			<roles>
+				<role>Technical and Solution Software Architect</role>
+			</roles>
+			<timezone>GMT +5.30</timezone>
+		</developer>
+	</developers>
+
+	<licenses>
+		<license>
+			<name>Community Project General License</name>
+			<url>https://www.linkedin.com/in/rahamathullah-s-18a12816/</url>
+			<comments>
+				Copyright © 2003-2050. All rights reserved.
+				
+				As this is a Community Project General License, you may use the project or part of the project for your own explore and learnings.
+			</comments>
+		</license>
+	</licenses>
+
+	<properties>
+		<java.version>21</java.version>
+	</properties>
+
+	<dependencies>
+		
+
+
+	</dependencies>
+
+</project>
